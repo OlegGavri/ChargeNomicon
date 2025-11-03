@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Charge Nomicon</string>
+    <string name="time_to_charge">Время до полного заряда(ЧЧ:ММ)</string>
+    <string name="remain_battery_capacity">Оставшаяся емкость аккумулятора(%)</string>
+    <string name="battery_capacity">Емкость аккумулятора(мкА*ч)</string>
+    <string name="instantaneous_battery_current">Мгновенный ток батареи(мкА)</string>
+    <string name="average_battery_current">Средний ток батареи(мкА)</string>
+    <string name="temperature">Температура(°C)</string>
+    <string name="voltage">Напряжение(V)</string>
+    <string name="battery_health">Состояние батареи</string>
+    <string name="battery_status">Состояние заряда</string>
+</resources>

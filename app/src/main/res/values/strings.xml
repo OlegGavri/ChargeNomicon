@@ -1,3 +1,12 @@
 <resources>
-    <string name="app_name">ChargeNomicon</string>
+    <string name="app_name">Charge Nomicon</string>
+    <string name="time_to_charge">Time remains to charge(HH:MM)</string>
+    <string name="remain_battery_capacity">Remaining battery capacity(%)</string>
+    <string name="battery_capacity">Battery capacity(uAh)</string>
+    <string name="instantaneous_battery_current">Instantaneous battery current(uA)</string>
+    <string name="average_battery_current">Average battery current(uA)</string>
+    <string name="temperature">Temperature(°C)</string>
+    <string name="voltage">Voltage(V)</string>
+    <string name="battery_health">Battery health</string>
+    <string name="battery_status">Battery status</string>
 </resources>
